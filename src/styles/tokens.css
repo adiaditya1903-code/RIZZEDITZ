@@ -1,0 +1,53 @@
+:root {
+  /* Core Studio Palette */
+  --bg-primary: #070709;
+  --bg-secondary: #0d0e13;
+  --bg-elevated: #14161e;
+  --bg-glass: rgba(13, 14, 19, 0.72);
+  --bg-glass-strong: rgba(13, 14, 19, 0.88);
+
+  /* Editorial & Grading Accents */
+  --accent-primary: #ff4d2e;
+  --accent-primary-glow: rgba(255, 77, 46, 0.36);
+  --accent-secondary: #22d3ee;
+  --accent-amber: #f59e0b;
+
+  /* Text Hierarchy */
+  --text-primary: #f4f3ef;
+  --text-secondary: #b2b5c0;
+  --text-muted: #6f7485;
+
+  /* Borders & Hairlines */
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-strong: rgba(255, 255, 255, 0.16);
+  --border-accent: rgba(255, 77, 46, 0.48);
+
+  /* Typography */
+  --font-display: 'Syne', 'Space Grotesk', system-ui, -apple-system, sans-serif;
+  --font-heading: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Layout & Radii */
+  --container-max: 1320px;
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 22px;
+  --radius-pill: 999px;
+
+  /* Elevation */
+  --shadow-card: 0 24px 60px rgba(0, 0, 0, 0.55);
+  --shadow-glow: 0 0 48px rgba(255, 77, 46, 0.22);
+
+  /* Transitions */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  /* Z-index layers */
+  --z-bg: 0;
+  --z-content: 10;
+  --z-nav: 100;
+  --z-modal: 500;
+  --z-cursor: 900;
+  --z-loader: 1000;
+}

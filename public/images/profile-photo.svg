@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 560" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="480" y2="560" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#131936" />
+      <stop offset="55%" stop-color="#181230" />
+      <stop offset="100%" stop-color="#0b0c18" />
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="38%" r="55%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.34" />
+      <stop offset="60%" stop-color="#38bdf8" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#0b0c18" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="silGrad" x1="240" y1="120" x2="240" y2="470" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#cbd5f5" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0.08" />
+    </linearGradient>
+  </defs>
+
+  <rect width="480" height="560" rx="28" fill="url(#bgGrad)" />
+  <rect width="480" height="560" rx="28" fill="url(#glow)" />
+
+  <!-- Subtle camera viewfinder frame -->
+  <path d="M44 76V44H76" stroke="#a78bfa" stroke-opacity="0.55" stroke-width="2.5" stroke-linecap="round" />
+  <path d="M404 44H436V76" stroke="#a78bfa" stroke-opacity="0.55" stroke-width="2.5" stroke-linecap="round" />
+  <path d="M44 484V516H76" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="2.5" stroke-linecap="round" />
+  <path d="M404 516H436V484" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="2.5" stroke-linecap="round" />
+
+  <!-- Minimalist portrait placeholder silhouette -->
+  <circle cx="240" cy="194" r="68" fill="url(#silGrad)" stroke="#a78bfa" stroke-opacity="0.35" stroke-width="2" />
+  <path
+    d="M116 446C124 348 176 300 240 300C304 300 356 348 364 446"
+    fill="url(#silGrad)"
+    stroke="#a78bfa"
+    stroke-opacity="0.35"
+    stroke-width="2"
+    stroke-linecap="round"
+  />
+
+  <!-- Identifiable placeholder label -->
+  <rect x="112" y="458" width="256" height="44" rx="22" fill="#0b0d1b" fill-opacity="0.86" stroke="#8b5cf6" stroke-opacity="0.45" />
+  <circle cx="136" cy="480" r="5" fill="#ff4d2e" />
+  <text x="152" y="485" fill="#e2e8f0" font-family="monospace" font-size="13" font-weight="600" letter-spacing="1.2">
+    PROFILE PHOTO · RM
+  </text>
+</svg>

@@ -1,0 +1,218 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  line-height: 1.6;
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  body.custom-cursor-active,
+  body.custom-cursor-active a,
+  body.custom-cursor-active button {
+    cursor: none;
+  }
+}
+
+img,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent-primary);
+  outline-offset: 3px;
+}
+
+/* Subtle cinematic film grain overlay */
+.film-grain {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 50;
+  opacity: 0.032;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.7) 0.5px, transparent 0.5px);
+  background-size: 3px 3px;
+}
+
+/* Smooth section-based background color & lighting transition layer */
+.page-bg-transition {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: var(--z-bg);
+  background-color: #06060b;
+  transition: background-color 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+  overflow: hidden;
+}
+
+.bg-glow-layer {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: opacity 0.95s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.bg-glow-layer.is-active {
+  opacity: 1;
+}
+
+/* Home: Deep black with subtle purple lighting */
+.bg-glow-home {
+  background:
+    radial-gradient(circle at 72% 38%, rgba(147, 51, 234, 0.16), transparent 52%),
+    radial-gradient(circle at 18% 24%, rgba(99, 102, 241, 0.08), transparent 48%);
+}
+
+/* About: Dark navy blue */
+.bg-glow-about {
+  background:
+    radial-gradient(circle at 24% 42%, rgba(30, 64, 175, 0.24), transparent 54%),
+    radial-gradient(circle at 80% 35%, rgba(56, 189, 248, 0.1), transparent 50%);
+}
+
+/* Services: Dark charcoal with purple highlights */
+.bg-glow-services {
+  background:
+    radial-gradient(circle at 78% 30%, rgba(168, 85, 247, 0.18), transparent 52%),
+    radial-gradient(circle at 22% 72%, rgba(139, 92, 246, 0.11), transparent 50%);
+}
+
+/* Recent Works: Cinematic black with violet lighting */
+.bg-glow-recent-works {
+  background:
+    radial-gradient(circle at 50% 22%, rgba(124, 58, 237, 0.2), transparent 56%),
+    radial-gradient(circle at 84% 74%, rgba(167, 139, 250, 0.11), transparent 48%);
+}
+
+/* Personal Details: Dark blue-purple gradient */
+.bg-glow-personal-details {
+  background:
+    linear-gradient(135deg, rgba(30, 58, 138, 0.28) 0%, rgba(88, 28, 135, 0.28) 100%),
+    radial-gradient(circle at 75% 32%, rgba(139, 92, 246, 0.18), transparent 52%);
+}
+
+/* Contact: Dark midnight purple */
+.bg-glow-contact {
+  background:
+    radial-gradient(circle at 30% 38%, rgba(107, 33, 168, 0.25), transparent 56%),
+    radial-gradient(circle at 76% 70%, rgba(76, 29, 149, 0.18), transparent 52%);
+}
+
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 0 clamp(1.25rem, 4vw, 3rem);
+}
+
+.section {
+  position: relative;
+  padding: clamp(4.5rem, 8vw, 7.5rem) 0;
+  z-index: var(--z-content);
+}
+
+.section-header {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  margin-bottom: clamp(2.25rem, 4vw, 3.5rem);
+}
+
+.section-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--accent-primary);
+}
+
+.section-eyebrow::before {
+  content: '';
+  width: 18px;
+  height: 1.5px;
+  background: var(--accent-primary);
+}
+
+.section-title {
+  font-family: var(--font-display);
+  font-size: clamp(2.1rem, 4.5vw, 3.6rem);
+  font-weight: 800;
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+  color: var(--text-primary);
+}
+
+.section-subtitle {
+  max-width: 600px;
+  font-size: clamp(1rem, 1.3vw, 1.125rem);
+  color: var(--text-secondary);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-primary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #232634;
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent-primary);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
